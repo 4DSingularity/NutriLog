@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Nama makanan -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Makanan"
+            android:inputType="textPersonName" />
+
+        <!-- Kalori -->
+        <EditText
+            android:id="@+id/etCalories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kalori (kkal)"
+            android:inputType="number"
+            android:layout_marginTop="8dp" />
+
+        <!-- Protein -->
+        <EditText
+            android:id="@+id/etProtein"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Protein (g)"
+            android:inputType="number"
+            android:layout_marginTop="8dp" />
+
+        <!-- Karbohidrat -->
+        <EditText
+            android:id="@+id/etCarbs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Karbohidrat (g)"
+            android:inputType="number"
+            android:layout_marginTop="8dp" />
+
+        <!-- Lemak -->
+        <EditText
+            android:id="@+id/etFat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Lemak (g)"
+            android:inputType="number"
+            android:layout_marginTop="8dp" />
+
+        <!-- Judul icon -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pilih Icon"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <!-- Pilihan icon -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <ImageView
+                android:id="@+id/iconChicken"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_chicken"
+                android:contentDescription="Ayam"
+                android:padding="4dp" />
+
+            <ImageView
+                android:id="@+id/iconEgg"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_egg"
+                android:contentDescription="Telur"
+                android:padding="4dp"
+                android:layout_marginStart="12dp" />
+
+            <ImageView
+                android:id="@+id/iconRice"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_rice"
+                android:contentDescription="Nasi"
+                android:padding="4dp"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <!-- Tombol simpan -->
+        <Button
+            android:id="@+id/btnSaveFood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Makanan"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>
